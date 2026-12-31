@@ -1,7 +1,9 @@
 # samples
 
-Public, standalone HTML/CSS/JavaScript prototypes. Each demo lives in a separate directory and can be opened directly using GitHub Pages. The root `index.html` is the catalogue; add a new card when publishing another demo.
+Public, independent HTML/CSS/JavaScript prototypes for Afghanistan. Each demo can be opened directly on GitHub Pages or saved as a standalone HTML file. The root catalogue has previews and download links. Add a separate folder and a catalogue card for future samples.
 
-- [Hariwa — Afghan shop](hariwa/): Dari, AFN, responsive offline storefront and sample admin. Open `hariwa/index.html` directly or download it. All images are original generated illustration assets; all prices, inventory, checkout and orders are simulations saved locally, not a real merchant or payment service.
+- [Hariwa — Herat storefront](hariwa/)
+- [Mehr — autumn/forest-green storefront](mehr/)
+- [Bazaarak — blue modern storefront](bazaarak/)
 
-Noto Sans Arabic fonts are embedded for offline rendering; see `hariwa/FONT-LICENSE.txt`.
+All three are Dari, use Afghani currency, support mobile and desktop, and have local simulated shopping, checkout, and order management. No real payment provider, merchant, or backend is connected. All product photography is original generated sample imagery; prices, discounts and inventory are illustrative. Font licensing is included in each directory.
